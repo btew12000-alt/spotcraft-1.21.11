@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "spotcraft",
+  "version": "${version}",
+  "name": "SpotCraft",
+  "description": "/music: play free online songs or your own files from Minecraft chat.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.spotcraft.SpotCraft"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
